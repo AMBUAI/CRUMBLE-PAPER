@@ -1,0 +1,22 @@
+{
+  "name": "crumbled-paper",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CRUMBLED PAPER - a semi-3D browser game where you throw crumpled paper balls into a dustbin from your classroom bench.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10",
+    "vitest": "^2.1.4"
+  }
+}
